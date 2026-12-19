@@ -1,7 +1,7 @@
 # es-validators
 
 [![tests](https://github.com/locoporelipad-pixel/es-validators/actions/workflows/tests.yml/badge.svg)](https://github.com/locoporelipad-pixel/es-validators/actions/workflows/tests.yml)
-![python](https://img.shields.io/badge/python-3.9%2B-blue)
+![python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 

@@ -7,7 +7,7 @@ name = "es-validators"
 version = "0.1.0"
 description = "Validate and normalize Spanish DNI, NIE, NIF, CIF, IBAN and CCC numbers. Zero dependencies."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 license = { text = "MIT" }
 authors = [{ name = "locoporelipad-pixel" }]
 keywords = ["spain", "dni", "nie", "nif", "cif", "iban", "ccc", "validation", "tax-id"]
